@@ -1,7 +1,9 @@
 # While loop--------------------------------------------------------------------------------------------
 # We use the reserved word while to make a while loop. 
-# It is used to execute a block of statements repeatedly until a given condition is satisfied. 
-# When the condition becomes false, the lines of code after the loop will be continued to be executed.
+# It is used to execute a block of statements repeatedly until a given 
+# condition is satisfied. 
+# When the condition becomes false, the lines of code after the loop will be 
+# continued to be executed.
 
 # While loop
 # syntax
@@ -14,7 +16,8 @@
 # # print 0 1 2 3 4
 #  ----when a = 5, a(5) is not greater than 5 therefore the loop ends 
 
-# If we are interested to run block of code once the condition is no longer true, we can use else.
+# If we are interested to run block of code once the condition is no longer true, 
+# we can use else.
 # a = 0
 # while a < 5:
 #     print(a)
@@ -47,13 +50,15 @@
 #     print('locked! too many attempt')
 
 # continue
-# With the continue statement we can skip the current iteration, and continue with the next:
+# With the continue statement we can skip the current iteration, 
+# and continue with the next:
 
-# count = 0
-# while count < 5: # while  count  is less than 5,
-#     if count == 3: #check -- if we have 3 as count, 
-#         count += 1 # increment  ---count = 4
-#         continue# and continue ----- i noticed is that of i comment out this line, it still gives same result
-#     print(count) # 0 1 2 4 
-#     count = count + 1      #    =5 from here loop ends 
-#     #  final output = 0 1 2 4
+count = 0
+while count < 5: # while  count  is less than 5,
+    if count == 3: #check -- if we have 3 as count, 
+        count += 1 # increment  ---count = 4
+        continue# and continue ----- i noticed is that of i comment out this line, it still gives same result
+    print(count) # 0 1 2 4 
+    count = count + 1      #    =5 from here loop ends bcus this count here adds 1 after
+                            # it has been incremented to 4 due to count ==3 being true!
+    #  final output = 0 1 2 4
