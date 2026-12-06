@@ -75,3 +75,11 @@
 #     # count += 1
 # --------------------------------------------------------------------------------------
 
+# FOR loop
+#  Loop is used for iterating over a sequence
+# (that is either a list, a tuple, a dictionary, a set, or a string).
+
+# we say
+num = [1, 2, 3, 4]
+for number in num:
+    print('hello')  # hello x4
