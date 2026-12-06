@@ -83,3 +83,10 @@
 num = [1, 2, 3, 4]
 for number in num:
     print('hello')  # hello x4
+# string loop
+word  = 'redis'
+for letter in word:
+    print(letter) # r  e  d  i  s
+for i in range(len(word)): # for each num in range 5 == 0-4, ....i = 0-4
+    print(word[i]) # print each index i (word)
+    # r  e  d  i  s
