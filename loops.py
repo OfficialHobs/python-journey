@@ -80,13 +80,18 @@
 # (that is either a list, a tuple, a dictionary, a set, or a string).
 
 # we say
-num = [1, 2, 3, 4]
-for number in num:
-    print('hello')  # hello x4
-# string loop
-word  = 'redis'
-for letter in word:
-    print(letter) # r  e  d  i  s
-for i in range(len(word)): # for each num in range 5 == 0-4, ....i = 0-4
-    print(word[i]) # print each index i (word)
-    # r  e  d  i  s
+# num = [1, 2, 3, 4]
+# for number in num:
+#     print('hello')  # hello x4
+# # string loop
+# word  = 'redis'
+# for letter in word:
+#     print(letter) # r  e  d  i  s
+# for i in range(len(word)): # for each num in range 5 == 0-4, ....i = 0-4
+#     print(word[i]) # print each index i (word)
+#     # r  e  d  i  s
+
+# -Using For loop on tuple
+# numbers = (0, 1, 2, 3, 4, 5)
+# for number in numbers:
+#     print(numbers)
