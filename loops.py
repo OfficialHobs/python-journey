@@ -96,18 +96,56 @@
 # for number in numbers:
 #     print(numbers)
 
-# for loop for dictionary
-person = {
-    "first_name" : "Uchiha",
-    "last_name" : "Sasuke",
-    "age" : "22",
-    "country" : "Japan",
-    "is_alive" : True,
-    "skills" : ["katana", "karate","jujutsu"],
-    "address" : {
-        "street" : "konoha",
-        "village" : "leaf"
-    }
-}
-for id in person:
-    print(id) # print the name of the list.
+# # for loop for dictionary
+# person = {
+#     "first_name" : "Uchiha",
+#     "last_name" : "Sasuke",
+#     "age" : "22",
+#     "country" : "Japan",
+#     "is_alive" : True,
+#     "skills" : ["katana", "karate","jujutsu"],
+#     "address" : {
+#         "street" : "konoha",
+#         "village" : "leaf"
+#     }
+# }
+# for id in person:
+#     print(id) # print the name of the list.
+# for id, value in person.items(): # using .item create like a temporary object to store both
+#                                 # id and value
+#     print(id,value)   # prints id and value  
+
+# # using for loop for a set
+# fruits = {'mango', 'cherry', 'orange', 'apple'}
+# for fruit in fruits:
+#     print(fruit)
+
+# # Break and Continue - Part 2
+# number = (1,2,3,4,5)
+# for num in number:
+#     print(num)
+#     if num == 3:
+#         break
+
+# # Continue: We use continue when we want to skip some of the steps in 
+# # the iteration of the loop.
+# numbers = (0,1,2,3,4,5)
+# for number in numbers:
+#     print(number)
+#     if number == 3:
+#         continue
+#     if number != 5:
+#         print('Next number should be ', number + 1)
+# else: 
+#     print("loop's end") # for short hand conditions need both if and else statements
+# print('outside the loop')
+
+# OR we say 
+# the only diffence here is that the if else statement is written differently
+numbers = (0,1,2,3,4,5)
+for number in numbers:
+    print(number)
+    if number == 3:
+        continue
+    print('Next number should be ', number + 1) if number != 5 else print("loop's end") # for short hand conditions need both if and else statements
+print('outside the loop')
