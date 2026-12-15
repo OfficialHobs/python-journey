@@ -95,3 +95,19 @@
 # numbers = (0, 1, 2, 3, 4, 5)
 # for number in numbers:
 #     print(numbers)
+
+# for loop for dictionary
+person = {
+    "first_name" : "Uchiha",
+    "last_name" : "Sasuke",
+    "age" : "22",
+    "country" : "Japan",
+    "is_alive" : True,
+    "skills" : ["katana", "karate","jujutsu"],
+    "address" : {
+        "street" : "konoha",
+        "village" : "leaf"
+    }
+}
+for id in person:
+    print(id) # print the name of the list.
