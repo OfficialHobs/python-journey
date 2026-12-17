@@ -142,10 +142,16 @@
 
 # OR we say 
 # the only diffence here is that the if else statement is written differently
-numbers = (0,1,2,3,4,5)
-for number in numbers:
-    print(number)
-    if number == 3:
-        continue
-    print('Next number should be ', number + 1) if number != 5 else print("loop's end") # for short hand conditions need both if and else statements
-print('outside the loop')
+# numbers = (0,1,2,3,4,5)
+# for number in numbers:
+#     print(number)
+#     if number == 3:
+#         continue
+#     # the below code is saying print this if number is not 5 else print this. 
+#     # it is called short hand condition 
+#     print('Next number should be ', number + 1) if number != 5 else print("loop's end") # for short hand conditions need both if and else statements
+# print('outside the loop')
+
+# # short hand example
+## id = 2
+## print('i am a boy') if id ==1 else print("i am a girl")
