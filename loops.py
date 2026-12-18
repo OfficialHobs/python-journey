@@ -129,16 +129,16 @@
 
 # # Continue: We use continue when we want to skip some of the steps in 
 # # the iteration of the loop.
-# numbers = (0,1,2,3,4,5)
-# for number in numbers:
-#     print(number)
-#     if number == 3:
-#         continue
-#     if number != 5:
-#         print('Next number should be ', number + 1)
-# else: 
-#     print("loop's end") # for short hand conditions need both if and else statements
-# print('outside the loop')
+numbers = (0,1,2,3,4,5)
+for number in numbers:
+    print(number)
+    if number == 3:
+        continue
+    if number != 5:
+        print('Next number should be ', number + 1)
+else: 
+    print("loop's end") # for short hand conditions need both if and else statements
+print('outside the loop')
 
 # OR we say 
 # the only diffence here is that the if else statement is written differently
