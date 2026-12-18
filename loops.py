@@ -180,4 +180,20 @@
 # for num in range(10):
 #     print(num) #0-9
 # for number in range(1,5):
-#     print(number) #1234
+#--------------------------------------------------------------
+
+# Nested For Loop
+biography = {
+    'full_name' : 'john doe',
+    'age' : 24,
+    'ids' : {
+        'bvn' : 234567876543,
+        'nin' : 987654456787
+    },
+    'nickname' : 'jd'
+}
+for keys in biography:
+    print(keys)
+    if keys == 'ids':
+        for ids in biography['ids']:
+            print(ids)
