@@ -129,16 +129,16 @@
 
 # # Continue: We use continue when we want to skip some of the steps in 
 # # the iteration of the loop.
-numbers = (0,1,2,3,4,5)
-for number in numbers:
-    print(number)
-    if number == 3:
-        continue
-    if number != 5:
-        print('Next number should be ', number + 1)
-else: 
-    print("loop's end") # for short hand conditions need both if and else statements
-print('outside the loop')
+# numbers = (0,1,2,3,4,5)
+# for number in numbers:
+#     print(number)
+#     if number == 3:
+#         continue
+#     if number != 5:
+#         print('Next number should be ', number + 1)
+# else: 
+#     print("loop's end") # for short hand conditions need both if and else statements
+# print('outside the loop')
 
 # OR we say 
 # the only diffence here is that the if else statement is written differently
@@ -155,3 +155,29 @@ print('outside the loop')
 # # short hand example
 ## id = 2
 ## print('i am a boy') if id ==1 else print("i am a girl")
+
+
+# The Range Function
+# The range() function is used to return a list of numbers. 
+# The range(start, end, step) takes three parameters: starting, ending and increment. 
+# By default it starts from 0 and the increment is 1. 
+# The range sequence needs at least 1 argument (end).
+
+# items = list(range(1,5))
+# print(items) #[1, 2, 3, 4]
+
+# item2 = list(range(5)) #[0, 1, 2, 3, 4]
+# item3 = list(range(1,8,2)) #[1, 3, 5, 7] skips by 2
+# print(item2)
+# print(item3)
+# item4 = list(range(11,0,-2)) #reverse order
+# print(item4) #[11, 9, 7, 5, 3, 1]
+# item5 = set(range(11,0,-2)) #[-1, -3, -5, -7, -9]
+# print(item5)
+# item6 = list(range(-1,-11,-2)) #[-1, -3, -5, -7, -9]
+# print(item6)
+
+# for num in range(10):
+#     print(num) #0-9
+# for number in range(1,5):
+#     print(number) #1234
