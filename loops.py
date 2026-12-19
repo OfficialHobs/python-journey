@@ -183,17 +183,24 @@
 #--------------------------------------------------------------
 
 # Nested For Loop
-biography = {
-    'full_name' : 'john doe',
-    'age' : 24,
-    'ids' : {
-        'bvn' : 234567876543,
-        'nin' : 987654456787
-    },
-    'nickname' : 'jd'
-}
-for keys in biography:
-    print(keys)
-    if keys == 'ids':
-        for ids in biography['ids']:
-            print(ids)
+# biography = {
+#     'full_name' : 'john doe',
+#     'age' : 24,
+#     'ids' : {
+#         'bvn' : 234567876543,
+#         'nin' : 987654456787
+#     },
+#     'nickname' : 'jd'
+# }
+# for keys in biography:
+#     print(keys)
+#     if keys == 'ids':
+#         for ids in biography['ids']:
+#             print(ids)
+
+# for else
+# If we want to execute some message when the loop ends, we use else.
+for n in range(4):
+    print(n)
+else:
+    print('no n')
