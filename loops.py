@@ -203,5 +203,15 @@
 for n in range(4):
     print(n)
 else:
-    print('11111') # just print something 
+    print('11111') # just print something
 
+
+#pass
+# In python when statement is required 
+# (after semicolon), but we don't like to execute any code there, 
+# we can write the word pass to avoid errors.
+
+# we can just use this as a placeholder 
+# for some conditions we want to run later in the future
+for n in range(2,10): #rnage 2-10 = 2-9
+    pass
